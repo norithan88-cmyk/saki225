@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T03:57:51.522627+00:00",
+  "generated_at_utc": "2026-12-06T13:06:42.605939+00:00",
   "pair": "日経225先物（NIY=F、CME円建て、大阪取引所の日経225先物の代理指標）",
   "latest_price": 60150.0,
   "variants": {
@@ -25,11 +25,11 @@
         {
           "key": "h1",
           "label": "1時間足",
-          "position_sigma": -0.77,
+          "position_sigma": -0.68,
           "momentum": "FLAT",
-          "mid": 60251.7,
-          "upper": 60515.2,
-          "lower": 59988.1
+          "mid": 60236.8,
+          "upper": 60491.9,
+          "lower": 59981.6
         },
         {
           "key": "h4",
